@@ -1,1 +1,1 @@
-Welcome to the hemajoo-gaming wiki!
+# Welcome to the **hemajoo-gaming** wiki.
